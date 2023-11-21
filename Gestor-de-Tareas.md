@@ -1,5 +1,5 @@
 # El proyecto es un gestor de tareas programado en Java
-# IDE utilizado: Visual estudio code
+# IDE utilizado: Visual Studio Code
 
 # Atributo de la clase:
 ## Tareas
