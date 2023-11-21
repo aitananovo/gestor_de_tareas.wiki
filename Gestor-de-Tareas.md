@@ -3,5 +3,14 @@ IDE utilizado: Visual estudio code
 
 Atributo de la clase:
 Tareas
-- Nome, descripción, IDE
-- 
+- ID
+- Título
+- Descripción
+
+Gestor de tareas
+- lista tareas
+
+Funciones:
+- Add
+- Delete
+- list
