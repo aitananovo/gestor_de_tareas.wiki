@@ -16,10 +16,10 @@
 
    Funciones:
    - Agregar tarea
-> > > - ID tarea
-> > > - Titulo tarea
-> > > - Prioridad tarea
-> > > - Fecha tarea
+> >  - ID tarea
+> >  - Titulo tarea
+> >  - Prioridad tarea
+> >  - Fecha tarea
    - Listar tarea
    - Eliminar tarea
    - Comentarios
