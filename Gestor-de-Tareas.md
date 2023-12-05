@@ -9,7 +9,6 @@
    - Descripción
    - Prioridad
    - Comentario
-   - Fechas
 
 ## Gestor de tareas
    - lista tareas
