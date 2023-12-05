@@ -18,7 +18,7 @@
 > >  - ID tarea
 > >  - Titulo tarea
 > >  - Prioridad tarea
-> >  - Fecha tarea
+> >  - String Comentario
    - Listar tarea
    - Eliminar tarea
    - Comentarios
