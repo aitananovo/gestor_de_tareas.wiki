@@ -1,6 +1,6 @@
 # El proyecto es un gestor de tareas programado en Java
 ## IDE utilizado: Visual Studio Code
-## Creadores: Aitana, Pablo, Marta
+## Creadores: Aitana, Pablo
 
 ## Atributo de la clase:
 ## Tareas
